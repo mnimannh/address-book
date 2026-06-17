@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Address Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📒 Address Book</h1>
+        <p>Manage your contacts easily</p>
+    </header>
+
+    <div class="card">
+        <h2>Add Contact</h2>
+
+        <div class="form-grid">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="text" id="phone" placeholder="Phone Number">
+
+            <input type="email" id="email" placeholder="Email Address">
+
+            <input type="text" id="street" placeholder="Street Address">
+
+            <input type="text" id="state" placeholder="State">
+
+            <input type="text" id="postcode" placeholder="Postcode">
+        </div>
+
+        <textarea id="description" placeholder="Description"></textarea>
+
+        <button class="btn-primary" onclick="addContact()">
+            Add Contact
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Search Contact</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search by name..."
+            onkeyup="searchContact()">
+    </div>
+
+    <div class="card">
+        <div class="table-header">
+            <h2>Contact List</h2>
+            <span id="contactCount">0 Contacts</span>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>Address</th>
+                    <th>Description</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+
+                <tbody id="contactTableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
