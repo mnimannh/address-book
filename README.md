@@ -13,11 +13,11 @@
 - JavaScript
 
 ## How to Run
-1. Download the project.
+1. Download the project.d
 2. Open `index.html` in your browser.
 
-## Screenshot
-(Add screenshot here)
+## Video Link
+https://youtu.be/xeKWWdoNIi0
 
 ## Author
 Muhammad Nor Iman
