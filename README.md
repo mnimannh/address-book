@@ -17,7 +17,7 @@
 2. Open `index.html` in your browser.
 
 ## Video Link
-https://youtu.be/xeKWWdoNIi0
+https://youtu.be/4Nup8bXaWw8
 
 ## Author
 Muhammad Nor Iman
